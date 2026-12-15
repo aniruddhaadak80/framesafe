@@ -14,7 +14,7 @@ authors = [{ name = "aniruddhaadak80" }]
 # and that must arrive as a reviewed manifest diff rather than as a silent CI drift.
 dependencies = [
   "pillow>=10.3,<14",
-  "numpy>=1.26,<3",
+  "numpy>=2.5.5,<3",
 ]
 
 [project.optional-dependencies]
